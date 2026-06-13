@@ -1,0 +1,6 @@
+{
+  "name": "Unique Resort & Lifestyle",
+  "description": "Luxurious resort experience in Bhagod, Valsad, Gujarat featuring indoor swimming pool, specialty dining, spa, family suites, movie theatre, and garden cafe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
